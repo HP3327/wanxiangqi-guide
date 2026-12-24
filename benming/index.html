@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F4EDDF">
+  <title>本命棋手 · 王者万象棋人格图鉴</title>
+  <meta name="description" content="8 道题，测出《王者万象棋》里最像你的本命棋手。22 位棋手人格档案，391 套可玩阵容全收录，还能生成你的专属本命牌。">
+  <meta property="og:title" content="哪一个棋手，是你的本命棋手？">
+  <meta property="og:description" content="8 道题照见你的棋风本能：22 位棋手、391 套可玩阵容，测完还能生成本命牌。">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23C64A32'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-size='40' font-weight='900' fill='%23FBF5E8' font-family='serif'%3E%E5%91%BD%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <a class="skip-link" href="#app">跳到主要内容</a>
+
+  <header class="site-head" id="siteHead">
+    <a class="brand" href="#/home" aria-label="本命棋手 · 回到首页">
+      <span class="brand-seal" aria-hidden="true"><i>命</i></span>
+      <span class="brand-word"><b>本命棋手</b><small>王者万象棋 · 人格图鉴</small></span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="#/home" data-nav="home">首页</a>
+      <a href="#/quiz" data-nav="quiz">测本命</a>
+      <a href="#/roster" data-nav="roster">棋手图鉴</a>
+      <a href="#/activity" data-nav="activity">活动台</a>
+    </nav>
+    <div class="head-tools">
+      <a class="my-result" id="myResult" href="#/quiz"><span class="mr-avatar" id="mrAvatar"></span><span id="myResultTxt">测本命</span></a>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="site-foot" id="siteFoot">
+    <div class="foot-inner">
+      <div class="foot-lead">
+        <span class="brand-seal small" aria-hidden="true"><i>命</i></span>
+        <div>
+          <h3>棋局会散，本命不会。</h3>
+          <p>把这份测试转给那个总跟你抢牌的开黑搭子，看看你们到底是天作之合，还是命中克星。</p>
+        </div>
+      </div>
+      <div class="foot-cols">
+        <div>
+          <b>快速入口</b>
+          <a href="#/quiz">落子 · 测本命</a>
+          <a href="#/roster">22 位棋手图鉴</a>
+          <a href="#/activity">本命应援计划</a>
+        </div>
+        <div>
+          <b>数据说明</b>
+          <p>棋手资料与阵容数据来自《王者万象棋》官方公开页面，更新至 2026-12-23。</p>
+          <p>测试解读为玩家向趣味内容，非官方设定；结果仅供娱乐。</p>
+        </div>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© 2026 本命棋手 · 玩家向趣味企划</span>
+      <span>非官方 · 与腾讯公司无关 · 棋手素材版权归原权利人所有</span>
+    </div>
+  </footer>
+
+  <nav class="tabbar" aria-label="底部导航">
+    <a href="#/home" data-nav="home"><span class="tab-ic">首</span><span>首页</span></a>
+    <a href="#/quiz" data-nav="quiz"><span class="tab-ic">测</span><span>测本命</span></a>
+    <a href="#/roster" data-nav="roster"><span class="tab-ic">鉴</span><span>图鉴</span></a>
+    <a href="#/activity" data-nav="activity"><span class="tab-ic">局</span><span>活动台</span></a>
+  </nav>
+
+  <div class="modal-root" id="modalRoot" aria-hidden="true"></div>
+  <div class="ritual" id="ritual" aria-hidden="true"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <canvas class="fx-canvas" id="fxCanvas" aria-hidden="true"></canvas>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
